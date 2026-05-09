@@ -1,21 +1,3 @@
-<<<<<<< HEAD
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
 # FloraVision
 FloraVision is a modern React-based plant e-commerce UI with a clean glassmorphism design, responsive layout, product cards, and interactive user interface components.
 
@@ -66,13 +48,13 @@ npm start
 
 
 📸 Preview
-<img width="1899" height="903" alt="image" src="https://github.com/user-attachments/assets/91afe83f-1004-4d1d-aedb-7f1bdea7c52b" />
-<img width="1899" height="743" alt="image" src="https://github.com/user-attachments/assets/d28376d0-6db4-4b5e-8753-a52d898ea5d6" />
-<img width="1897" height="806" alt="image" src="https://github.com/user-attachments/assets/1bada25e-650c-47b7-b21d-9b85728a689c" />
-<img width="1882" height="760" alt="image" src="https://github.com/user-attachments/assets/69596746-c9ba-48dc-9d62-7d2af6f44292" />
-<img width="1887" height="800" alt="image" src="https://github.com/user-attachments/assets/4cb5fb8f-9b4d-433c-92d2-b8bc4c5f7183" />
-<img width="1870" height="605" alt="image" src="https://github.com/user-attachments/assets/05f76d2c-f3e1-45ef-95e2-42e2f8c19db1" />
+<img width="1899" height="903" alt="Screenshot 2026-05-09 175506" src="https://github.com/user-attachments/assets/4fb87408-b0a4-4c20-a64d-dcf0d039d7dd" />
+<img width="1899" height="743" alt="Screenshot 2026-05-09 175800" src="https://github.com/user-attachments/assets/db813470-326a-4b01-903e-1dd0e774f1b4" />
+<img width="1897" height="806" alt="Screenshot 2026-05-09 175825" src="https://github.com/user-attachments/assets/8b84eaf4-216f-4fb0-8b5f-b6a7d6291c46" />
+<img width="1882" height="760" alt="Screenshot 2026-05-09 175846" src="https://github.com/user-attachments/assets/1b91dda1-5068-48e3-9b9b-217f96ef3fa6" />
+<img width="1887" height="800" alt="Screenshot 2026-05-09 175903" src="https://github.com/user-attachments/assets/60f19096-6e08-4cd3-9507-0e6e2d4ebc1c" />
+<img width="1870" height="605" alt="Screenshot 2026-05-09 175921" src="https://github.com/user-attachments/assets/983da2de-7033-4409-b0a1-97bbab5ac050" />
 
 
 
->>>>>>> c4135b518583b06e494b128d64a7b358f51dc9e4
+
