@@ -9,6 +9,17 @@ import { FiSearch } from "react-icons/fi";
 import { RiShoppingBagLine } from "react-icons/ri";
 import { HiOutlineMenuAlt3 } from "react-icons/hi";
 import Navbar from './Navbar';
+import aglaonema1 from "../assets/Images/aglaonema1.png";
+import logo from "../assets/Images/logo.png";
+import plantain from "../assets/Images/plantain.png";
+import rosegold from "../assets/Images/rosegold.png";
+import aglaonema2 from "../assets/Images/aglaonema2.png";
+import plant2 from "../assets/Images/plant2.png";
+import swisscheese from "../assets/Images/swisscheese.png";
+import sanseviria from "../assets/Images/sanseviria.png";
+import cactus from "../assets/Images/cactus.png";
+import agave from "../assets/Images/agave.png";
+
 
 
 const Home = () => {
@@ -34,7 +45,7 @@ const Home = () => {
     <div className='card-container'>
         <div className='glass-card'>
         <img className='plant-img'
-        src='\src\assets\Images\Rose Gold Feminine Calligraphy Monogram Logo(15) 3 (1).png'
+        src={aglaonema1}
         alt="Aglaonema"/>
 
         <div className="card-content">
@@ -60,7 +71,7 @@ const Home = () => {
      <div className='card'>
       <div className="user-info">
         <img 
-          src="\src\assets\Images\unsplash_3TLl_97HNJo.png" 
+          src={logo} 
           alt="Ronnie Hamill" 
           className="avatar" 
         /> 
@@ -83,7 +94,7 @@ const Home = () => {
 <h1 className='mid-heading'>Our Trendy plants</h1>
 <div className='blur-card'>
 <div className='plant'>
-<img src='\src\assets\Images\Rose Gold Feminine Calligraphy Monogram Logo(20) 1.png'
+<img src={plantain}
 className='green-plant'
 alt='green-plant'/>    
 </div>
@@ -112,7 +123,7 @@ alt='green-plant'/>
 </div>
 </div>    
 <div className='plant'>
-<img src='\src\assets\Images\Rose Gold Feminine Calligraphy Monogram Logo(20) 2 (1).png'
+<img src={rosegold}
 className='green-plant1'
 alt='green-plant'/>    
 </div>
@@ -129,7 +140,7 @@ alt='green-plant'/>
 <div className="plantt-card">
         <div className="image-container">
           <img 
-            src="\src\assets\Images\Rose Gold Feminine Calligraphy Monogram Logo(15) 3.png" 
+            src={aglaonema2} 
             alt="aglaonema" 
             className="plant-img1" 
           />
@@ -149,7 +160,7 @@ alt='green-plant'/>
 <div className="plantt-card">
         <div className="image-container">
           <img 
-            src="\src\assets\Images\Rose Gold Feminine Calligraphy Monogram Logo(20) 1.png"
+            src={plantain}
             alt="Plantain Lilies" 
             className="plant-img2" 
           />
@@ -169,7 +180,7 @@ alt='green-plant'/>
 <div className="plantt-card">
         <div className="image-container">
           <img 
-            src="\src\assets\Images\Rose Gold Feminine Calligraphy Monogram Logo(15) 2 (1).png" 
+            src={cactus}
             alt="Cactus" 
             className="plant-img3" 
           />
@@ -192,7 +203,7 @@ alt='green-plant'/>
 <div className="plantt-card">
         <div className="image-container">
           <img 
-            src="\src\assets\Images\Rose Gold Feminine Calligraphy Monogram Logo(15) 2.png"
+            src={swisscheese}
             alt="Swiss cheese Plant" 
             className="plant-img3" 
           />
@@ -212,7 +223,7 @@ alt='green-plant'/>
 <div className="plantt-card">
         <div className="image-container">
           <img 
-            src="\src\assets\Images\Rose Gold Feminine Calligraphy Monogram Logo(15) 2 (2).png"
+            src={sanseviria}
             alt="Sansevieria plant" 
             className="plant-img3" 
           />
@@ -232,7 +243,7 @@ alt='green-plant'/>
 <div className="plantt-card">
         <div className="image-container">
           <img 
-            src="\src\assets\Images\Rose Gold Feminine Calligraphy Monogram Logo(15) 2 (3).png"
+            src={agave}
             alt="Agave plant" 
             className="plant-img3" 
           />
@@ -260,7 +271,7 @@ alt='green-plant'/>
 <div className="review-card">
 <div className="card-header">
   <div className='profile-pic'>
-  <img src='\src\assets\Images\unsplash_3TLl_97HNJo.png'
+  <img src={logo}
   alt='Shelly Russel'
   className='avtar2'/>
   </div>
@@ -279,7 +290,7 @@ alt='green-plant'/>
 <div className="review-card">
 <div className="card-header">
   <div className='profile-pic'>
-  <img src='\src\assets\Images\unsplash_3TLl_97HNJo.png'
+  <img src={logo}
   alt='Lula Rolfson'
   className='avtar2'/>
   </div>
@@ -295,7 +306,7 @@ alt='green-plant'/>
 <div className="review-card">
 <div className="card-header">
   <div className='profile-pic'>
-  <img src='\src\assets\Images\unsplash_3TLl_97HNJo.png'
+  <img src={logo}
   alt='Carol Huels'
   className='avtar2'/>
   </div>
@@ -319,7 +330,7 @@ alt='green-plant'/>
 <h1 className='mid-heading'>Our Best o2</h1>
 <div className='blur-card2'>
 <div className='plant'>
-<img src='\src\assets\Images\Rose Gold Feminine Calligraphy Monogram Logo(15) 3 (1).png'
+<img src={aglaonema1}
 className='green-plant'
 alt='green-plant'/>    
 </div>
@@ -350,7 +361,7 @@ alt='green-plant'/>
     
         <div className="footer-col about">
           <div className="nav-logo">
-            <img src='\src\assets\Images\plant 1.png'
+            <img src={plant2}
             className='logo'
             alt='logo'/>
             <span className="logo-text">FloraVision<span>.</span></span>
